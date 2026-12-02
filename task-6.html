@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Course Registration Mini Project
+
+        let studentName = "Fathima Nabeela";
+        let studentAge = 20;
+        let courseName = "Full Stack Web Development";
+        let courseFee = 75000.00;
+        let registrationStatus = "Pending";
+
+        console.log("========================================");
+        console.log("     Initial Registration State       ");
+        console.log("========================================");
+        console.log("|| Student Name        : " + studentName);
+        console.log("|| Student Age         : " + studentAge);
+        console.log("|| Course Name         : " + courseName);
+        console.log("|| Registration Status : " + registrationStatus);
+        console.log("                                            ");
+        console.log("                                            ");
+
+
+        registrationStatus = "Approved";
+
+        const discountPercentage = 0.10;// 10/100
+        let discountAmount = courseFee * discountPercentage;
+        let finalFee = courseFee - discountAmount;
+
+        console.log("========================================");
+        console.log("           PAYMENT DETAILS       ");
+        console.log("========================================");
+        console.log("|| Student Name        : " + studentName);
+        console.log("|| Student Age         : " + studentAge);
+        console.log("|| Course Name         : " + courseName);
+        console.log("|| Registration Status : " + registrationStatus + "(Updated)");
+        console.log("----------------------------------------");
+        console.log("                                            ");
+
+        console.log("|| Course Fee          :  " + courseFee.toFixed(2));
+        console.log("|| Discount (10%)      : ( " + discountAmount.toFixed(2) + ")");
+        console.log("|| Final Amount        :  " + finalFee.toFixed(2));
+        console.log("========================================");
+    </script>
+</body>
+
+</html>

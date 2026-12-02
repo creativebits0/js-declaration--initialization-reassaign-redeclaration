@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 3 – Redeclaration (12–15)</title>
+</head>
+
+<body>
+
+    <script>
+        // Task 12 – Redeclare var
+        console.log("");
+        console.log("  12. Redeclare var ");
+        console.log("========================================");
+        console.log("variables declared with var can be redeclared");
+
+        var name = "Nabeela"
+        var name = "Fathima";
+        console.log("Final name value :" + name);
+
+        // Task 13 – Redeclare let
+        console.log("");
+        console.log("  13. Redeclare let ");
+        console.log("========================================");
+        console.log("variables declared with let cannot be redeclared");
+
+
+        let age = 20;
+        let age = 30;
+        console.log("Final age value :" + age);
+
+        // Task 14 – Redeclare const
+
+        console.log("");
+        console.log("  14. Redeclare const ");
+        console.log("========================================");
+        console.log("variables declared with const cannot be redeclared");
+
+
+        const course = "FSD";
+        const course = "Mobile Application Dev";
+        console.log("Final agcourse value :" + course);
+
+        // Task 15 – Compare redeclaration
+
+        console.log("");
+        console.log("  15. Compare redelaration ");
+        console.log("========================================");
+
+        var x = 10;
+        var x = 20;
+        console.log("Using Var :" + x); //works
+
+        let y = 10;
+        let y = 20;
+        console.log("Using Let :" + y); //error
+
+        const z = 10;
+        const z = 20;
+        console.log("Using Var :" + z);// error
+
+    </script>
+</body>
+
+</html>

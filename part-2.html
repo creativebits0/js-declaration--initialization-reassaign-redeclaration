@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 2 – Reassignment (7–11)</title>
+</head>
+
+<body>
+
+
+    <script>
+        // Task 7 – Update a price
+
+        console.log("");
+        console.log("  7. Update a price. ");
+        console.log("========================================");
+        console.log("variables declared with let can be reassigned");
+
+        let price;
+        price = 1000;
+        console.log("Price before update : " + price);
+        price = 2000;
+        console.log("Price After update : " + price);
+
+        // Task 8 – Update a counter
+
+        console.log("");
+        console.log("  8. Update a counter ");
+        console.log("========================================");
+        console.log("variables declared with var can be reassigned");
+
+        var counter;
+        counter = 10;
+        counter = 20;
+        counter = 30;
+        console.log("Final Counter Value : " + counter);
+
+
+        // Task 9 – Update student status
+
+        console.log("");
+        console.log("  9. Update student status ");
+        console.log("========================================");
+        console.log("variables declared with let can be reassigned");
+
+
+        let studentStatus = "Pending";
+        studentStatus = "Approved";
+        console.log("Current Status : " + studentStatus);
+
+
+        // Task 11 – Swap two values
+        console.log("");
+        console.log("  11. Swap two values ");
+        console.log("========================================");
+
+        let firstNumber = 100;
+        let secondNumber = 200;
+
+        let swep = firstNumber; // swep => 100
+        firstNumber = secondNumber; // firstnumber => 200
+        secondNumber = swep; // second number => 100
+
+        console.log("At last First Number : " + firstNumber);
+        console.log("At last Second Number : " + secondNumber);
+        console.log("At last Swep Number : " + swep);
+
+        // Task 10 – Reassign a const
+
+        console.log("");
+        console.log("  10. Reassign a const ");
+        console.log("========================================");
+        console.log("variables declared with const cannot be reassigned");
+
+        const totalMarks = 80;
+        totalMarks = 90;
+        console.log("Total Marks : " + totalMarks);
+    </script>
+</body>
+
+</html>

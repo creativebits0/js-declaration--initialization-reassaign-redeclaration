@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 4 – Hoisting & Temporal Dead Zone (16–21)</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        console.log("========================================");
+        console.log("Part 4 – Hoisting & Temporal Dead Zone (16–21)");
+        console.log("========================================");
+
+
+        console.log(name);
+        var name = "Ahshan";
+
+
+        console.log(age);
+        let age = 25;
+        console.log("Cannot access age before initialization")
+        console.log("========================================");
+        console.log("");
+
+        console.log(city);
+        const city = "Kalmunai";
+        console.log("Cannot access city before initialization")
+        console.log("========================================");
+        console.log("");
+
+
+        // Program A:
+        console.log(a);
+        var a = 100; // undefined
+        console.log("var is hoisted and pre-initialized with undefined")
+        console.log("========================================");
+        console.log("");
+        // Program B:
+        console.log(b);
+        let b = 200; // error
+        console.log("let is hoisted but remains uninitialized. ")
+        console.log("========================================");
+        console.log("");
+
+
+
+        let course = "React";
+        console.log(course);
+        let course = "Node.js";
+        console.log(" let cannot be redeclared with the same variable name ")
+        console.log("========================================");
+        console.log("");
+
+    </script>
+</body>
+
+</html>

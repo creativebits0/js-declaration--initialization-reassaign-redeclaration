@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 6 – Real-World Programming Tasks (26–30)</title>
+</head>
+
+<body>
+
+    <script>
+        // Task 26 – Student information
+        console.log("========================================");
+        console.log("     Student Information       ");
+        console.log("========================================");
+        console.log("");
+        let firstName = "Nabeela";
+        let lastName = "Sadiq";
+        let studentAge = 20;
+        let email = "nabeela@gmail.com";
+        let courseName = "React";
+        let city = "Colombo";
+        let registrationStatus = "Approved";
+
+        console.log("First Name          : " + firstName);
+        console.log("Last Name           : " + lastName);
+        console.log("Age                 : " + studentAge);
+        console.log("Email               : " + email);
+        console.log("Course Name         : " + courseName);
+        console.log("City                : " + city);
+        console.log("Registration Status : " + registrationStatus);
+        console.log("");
+
+        // Task 27 – Shopping bill
+        console.log("========================================");
+        console.log("     Shopping Bill      ");
+        console.log("========================================");
+        console.log("");
+        let productName = "Biscuit packet";
+        let productPrice = 200;
+        let qty = 20;
+        let discount = 5;
+        let finalTotal = productPrice * qty;
+        let finalAmount = finalTotal - (finalTotal * discount / 100);
+
+        console.log("Product Name           : " + productName);
+        console.log("Product Price          : " + productPrice + " Rs " + "Quantity : " + qty);
+        console.log("Total amount after     : " + discount + " % of discount is =>" + finalAmount + " Rs");
+        console.log("");
+
+
+        // Task 28 – Employee salary
+        console.log("========================================");
+        console.log("     Employee Salary       ");
+        console.log("========================================");
+        console.log("");
+        let employeeName = "Raj";
+        let basicSalary = 120000;
+        let allowance = 5000;
+        let deduction = 2000;
+        let netSalary = basicSalary + allowance - deduction;
+
+        console.log("Employee Name              : " + employeeName);
+        console.log("Basic Salary               : " + basicSalary);
+        console.log("========================================");
+        console.log("Net Salary after adding    : Rs. " + allowance + " of allowance & Rs. " + deduction + " of deduction is => " + netSalary);
+        console.log("========================================");
+        console.log("");
+
+        // Task 29 – Variable update system – bank balance
+        console.log("========================================");
+        console.log("     Bank Balance System Update       ");
+        console.log("========================================");
+        console.log("");
+        let initialBankBalance = 10000;
+        let deposit = 5000;
+        let finalBalance = initialBankBalance + deposit;
+        let withdraw = 2000;
+        finalBalance = finalBalance - withdraw;
+        // deposit = 3000;
+        // finalBalance = finalBalance + deposit;
+
+
+        console.log("Initial Amount         : " + initialBankBalance);
+        console.log("Deposit                : " + deposit);
+        console.log("Withdraw               : " + withdraw);
+        deposit = 3000;
+        finalBalance = finalBalance + deposit;
+        console.log("Deposit                : " + deposit);
+        console.log("========================================");
+
+        console.log("Final Balance is       : " + finalBalance);
+
+        console.log("========================================");
+
+
+    </script>
+
+</body>
+
+</html>
